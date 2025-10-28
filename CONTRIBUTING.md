@@ -1,27 +1,27 @@
-# Guía de Contribución - Jireh.Finance
+# GuÃ­a de ContribuciÃ³n - Jireh.Finance
 
-¡Gracias por tu interés en contribuir a Jireh.Finance! ??
+Â¡Gracias por tu interÃ©s en contribuir a Jireh.Finance! ğŸ‰
 
-Esta biblioteca es un proyecto de código abierto y valoramos toda contribución, ya sea reportando bugs, sugiriendo nuevas funcionalidades, mejorando la documentación o enviando código.
+Esta biblioteca es un proyecto de cÃ³digo abierto y valoramos toda contribuciÃ³n, ya sea reportando bugs, sugiriendo nuevas funcionalidades, mejorando la documentaciÃ³n o enviando cÃ³digo.
 
 ---
 
-## ?? Reportar Bugs
+## ğŸ› Reportar Bugs
 
 Si encuentras un bug, por favor:
 
 1. Verifica que no haya sido reportado previamente en [Issues](https://github.com/joshuaf26/Jireh.Finance/issues)
 2. Crea un nuevo issue con:
-   - Título descriptivo
+   - TÃ­tulo descriptivo
    - Pasos para reproducir el problema
    - Comportamiento esperado vs comportamiento actual
-   - Versión de la biblioteca y .NET
-   - Ejemplo de código si es posible
+   - VersiÃ³n de la biblioteca y .NET
+   - Ejemplo de cÃ³digo si es posible
 
 **Template:**
 ```
-### Descripción
-[Descripción breve del problema]
+### DescripciÃ³n
+[DescripciÃ³n breve del problema]
 
 ### Pasos para Reproducir
 1. [Primer paso]
@@ -29,10 +29,10 @@ Si encuentras un bug, por favor:
 3. [...]
 
 ### Comportamiento Esperado
-[Qué debería ocurrir]
+[QuÃ© deberÃ­a ocurrir]
 
 ### Comportamiento Actual
-[Qué ocurre en realidad]
+[QuÃ© ocurre en realidad]
 
 ### Entorno
 - Jireh.Finance: v1.0.0
@@ -42,7 +42,7 @@ Si encuentras un bug, por favor:
 
 ---
 
-## ?? Sugerir Nuevas Funcionalidades
+## ğŸ’¡ Sugerir Nuevas Funcionalidades
 
 Para proponer nuevas funcionalidades:
 
@@ -50,19 +50,19 @@ Para proponer nuevas funcionalidades:
 2. Describe:
    - El problema que resuelve
    - La funcionalidad propuesta
-   - Casos de uso específicos
+   - Casos de uso especÃ­ficos
    - API sugerida (si aplica)
 
 ---
 
-## ?? Contribuir con Código
+## ğŸ”§ Contribuir con CÃ³digo
 
 ### 1. Fork y Clone
 
 ```bash
 # Fork el repositorio desde GitHub
 # Luego clona tu fork
-git clone https://github.com/tu-usuario/Jireh.Finance.git
+git clone https://github.com/joshuaf26/Jireh.Finance.git
 cd Jireh.Finance
 ```
 
@@ -74,24 +74,24 @@ git checkout -b feature/mi-nueva-funcionalidad
 git checkout -b fix/correccion-bug
 ```
 
-Convención de nombres de ramas:
+ConvenciÃ³n de nombres de ramas:
 - `feature/descripcion` - Nuevas funcionalidades
-- `fix/descripcion` - Corrección de bugs
-- `docs/descripcion` - Mejoras en documentación
-- `refactor/descripcion` - Refactorización sin cambios de funcionalidad
+- `fix/descripcion` - CorrecciÃ³n de bugs
+- `docs/descripcion` - Mejoras en documentaciÃ³n
+- `refactor/descripcion` - RefactorizaciÃ³n sin cambios de funcionalidad
 
 ### 3. Realizar Cambios
 
-#### Estándares de Código
+#### EstÃ¡ndares de CÃ³digo
 
-- **Idioma:** Código y comentarios en **español** (mantener consistencia)
+- **Idioma:** CÃ³digo y comentarios en **espaÃ±ol** (mantener consistencia)
 - **Estilo:** Seguir las convenciones de C# y .NET
 - **Naming:**
-  - PascalCase para clases, métodos, propiedades públicas
-  - camelCase para variables locales y parámetros
-  - Nombres descriptivos en español
+  - PascalCase para clases, mÃ©todos, propiedades pÃºblicas
+  - camelCase para variables locales y parÃ¡metros
+  - Nombres descriptivos en espaÃ±ol
   
-- **Documentación XML:** Todos los métodos públicos deben tener documentación XML
+- **DocumentaciÃ³n XML:** Todos los mÃ©todos pÃºblicos deben tener documentaciÃ³n XML
 
 ```csharp
 /// <summary>
@@ -99,21 +99,21 @@ Convención de nombres de ramas:
 /// </summary>
 /// <param name="valorFuturo">Valor futuro a descontar.</param>
 /// <param name="tasa">Tasa de descuento anual.</param>
-/// <param name="periodos">Número de períodos.</param>
+/// <param name="periodos">NÃºmero de perÃ­odos.</param>
 /// <returns>Valor presente calculado.</returns>
 public static decimal CalcularValorPresente(decimal valorFuturo, decimal tasa, int periodos)
 {
-    // Implementación
+    // ImplementaciÃ³n
 }
 ```
 
-- **Validaciones:** Siempre validar parámetros de entrada
-- **Precisión:** Usar `decimal` para cálculos financieros
+- **Validaciones:** Siempre validar parÃ¡metros de entrada
+- **PrecisiÃ³n:** Usar `decimal` para cÃ¡lculos financieros
 - **Inmutabilidad:** Preferir modelos inmutables cuando sea posible
 
 ### 4. Pruebas
 
-**IMPORTANTE:** Todo código nuevo debe incluir pruebas unitarias.
+**IMPORTANTE:** Todo cÃ³digo nuevo debe incluir pruebas unitarias.
 
 ```bash
 # Si no existe, crear proyecto de pruebas
@@ -161,22 +161,22 @@ dotnet pack --configuration Release
 
 ### 6. Commit
 
-Usa mensajes de commit descriptivos en español:
+Usa mensajes de commit descriptivos en espaÃ±ol:
 
 ```bash
 git add .
-git commit -m "feat: agregar cálculo de TIR"
+git commit -m "feat: agregar cÃ¡lculo de TIR"
 # o
-git commit -m "fix: corregir redondeo en última cuota del sistema alemán"
+git commit -m "fix: corregir redondeo en Ãºltima cuota del sistema alemÃ¡n"
 # o
 git commit -m "docs: actualizar ejemplos en README"
 ```
 
-Convención de prefijos:
+ConvenciÃ³n de prefijos:
 - `feat:` - Nueva funcionalidad
-- `fix:` - Corrección de bug
-- `docs:` - Cambios en documentación
-- `refactor:` - Refactorización
+- `fix:` - CorrecciÃ³n de bug
+- `docs:` - Cambios en documentaciÃ³n
+- `refactor:` - RefactorizaciÃ³n
 - `test:` - Agregar o modificar tests
 - `style:` - Cambios de formato (no afectan funcionalidad)
 - `chore:` - Tareas de mantenimiento
@@ -189,116 +189,116 @@ git push origin feature/mi-nueva-funcionalidad
 
 Luego crea un Pull Request en GitHub con:
 
-- Título descriptivo
-- Descripción de los cambios realizados
+- TÃ­tulo descriptivo
+- DescripciÃ³n de los cambios realizados
 - Referencias a issues relacionados (si aplica)
 - Checklist completado (ver abajo)
 
 **Template de PR:**
 
 ```markdown
-## Descripción
-[Descripción breve de los cambios]
+## DescripciÃ³n
+[DescripciÃ³n breve de los cambios]
 
 ## Tipo de Cambio
 - [ ] Bug fix
 - [ ] Nueva funcionalidad
 - [ ] Breaking change
-- [ ] Documentación
+- [ ] DocumentaciÃ³n
 
-## ¿Cómo se ha Probado?
+## Â¿CÃ³mo se ha Probado?
 [Describe las pruebas realizadas]
 
 ## Checklist
-- [ ] El código compila sin errores ni warnings
+- [ ] El cÃ³digo compila sin errores ni warnings
 - [ ] Se agregaron/actualizaron pruebas unitarias
 - [ ] Todas las pruebas pasan exitosamente
-- [ ] Se actualizó la documentación (README, XML comments)
-- [ ] Se siguieron los estándares de código
-- [ ] Los commits siguen la convención de mensajes
+- [ ] Se actualizÃ³ la documentaciÃ³n (README, XML comments)
+- [ ] Se siguieron los estÃ¡ndares de cÃ³digo
+- [ ] Los commits siguen la convenciÃ³n de mensajes
 ```
 
 ---
 
-## ?? Mejorar Documentación
+## ğŸ“ Mejorar DocumentaciÃ³n
 
-La documentación es tan importante como el código:
+La documentaciÃ³n es tan importante como el cÃ³digo:
 
-- **README.md:** Ejemplos, guías de uso
-- **CHANGELOG.md:** Documentar cambios en cada versión
-- **XML Comments:** Documentación IntelliSense
-- **Ejemplos:** Casos de uso prácticos en `/Examples`
+- **README.md:** Ejemplos, guÃ­as de uso
+- **CHANGELOG.md:** Documentar cambios en cada versiÃ³n
+- **XML Comments:** DocumentaciÃ³n IntelliSense
+- **Ejemplos:** Casos de uso prÃ¡cticos en `/Examples`
 
 ---
 
-## ?? Proceso de Revisión
+## ğŸ” Proceso de RevisiÃ³n
 
-1. Tu PR será revisado por los mantenedores
+1. Tu PR serÃ¡ revisado por los mantenedores
 2. Puede haber comentarios o solicitudes de cambios
-3. Una vez aprobado, será merged al branch principal
-4. Los cambios se incluirán en la próxima release
+3. Una vez aprobado, serÃ¡ merged al branch principal
+4. Los cambios se incluirÃ¡n en la prÃ³xima release
 
 ---
 
-## ?? Proceso de Release
+## ğŸ“¦ Proceso de Release
 
-Las releases siguen [Versionamiento Semántico](https://semver.org/lang/es/):
+Las releases siguen [Versionamiento SemÃ¡ntico](https://semver.org/lang/es/):
 
 - **MAJOR** (X.0.0): Cambios incompatibles con versiones anteriores
-- **MINOR** (0.X.0): Nueva funcionalidad compatible hacia atrás
+- **MINOR** (0.X.0): Nueva funcionalidad compatible hacia atrÃ¡s
 - **PATCH** (0.0.X): Correcciones de bugs compatibles
 
 ---
 
-## ?? Áreas de Contribución Prioritarias
+## ğŸ¯ Ãreas de ContribuciÃ³n Prioritarias
 
-Algunas áreas donde se necesita ayuda:
+Algunas Ã¡reas donde se necesita ayuda:
 
 ### Funcionalidades Deseadas (v1.1+)
-- [ ] Cálculo de TIR (Tasa Interna de Retorno)
+- [ ] CÃ¡lculo de TIR (Tasa Interna de Retorno)
 - [ ] Valor Presente Neto (VPN)
 - [ ] Anualidades y perpetuidades
-- [ ] Conversión entre tipos de tasas
+- [ ] ConversiÃ³n entre tipos de tasas
 - [ ] Proyectos de pruebas unitarias (xUnit/NUnit)
 
-### Documentación
-- [ ] Traducir README al inglés
+### DocumentaciÃ³n
+- [ ] Traducir README al inglÃ©s
 - [ ] Crear video tutoriales
 - [ ] Ejemplos adicionales
-- [ ] Documentación de casos reales
+- [ ] DocumentaciÃ³n de casos reales
 
 ### Tooling
 - [ ] CI/CD con GitHub Actions
-- [ ] Análisis de código estático
+- [ ] AnÃ¡lisis de cÃ³digo estÃ¡tico
 - [ ] Benchmarks de rendimiento
 - [ ] Plantillas de proyecto
 
 ---
 
-## ?? Contacto
+## ğŸ“ Contacto
 
 - **Issues:** [GitHub Issues](https://github.com/joshuaf26/Jireh.Finance/issues)
 - **Discussions:** [GitHub Discussions](https://github.com/joshuaf26/Jireh.Finance/discussions)
-- **Email:** [Contacto directo]
+- **Email:** jfloresgerardo@gmail.com
 
 ---
 
-## ?? Código de Conducta
+## ğŸ“œ CÃ³digo de Conducta
 
-Este proyecto adhiere a un código de conducta. Al participar, te comprometes a:
+Este proyecto adhiere a un cÃ³digo de conducta. Al participar, te comprometes a:
 
 - Ser respetuoso con otros contribuidores
-- Aceptar críticas constructivas
+- Aceptar crÃ­ticas constructivas
 - Enfocarse en lo mejor para la comunidad
-- Mostrar empatía hacia otros miembros
+- Mostrar empatÃ­a hacia otros miembros
 
 ---
 
-## ?? Agradecimientos
+## ğŸ™ Agradecimientos
 
-Gracias a todos los que han contribuido o planean contribuir a Jireh.Finance. ¡Tu ayuda hace que este proyecto sea mejor!
+Gracias a todos los que han contribuido o planean contribuir a Jireh.Finance. Â¡Tu ayuda hace que este proyecto sea mejor!
 
 ---
 
-**¡Feliz codificación! ??**
+**Â¡Feliz codificaciÃ³n! ğŸš€**
 

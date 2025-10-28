@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![.NET](https://img.shields.io/badge/.NET-8.0-blue.svg)](https://dotnet.microsoft.com/download)
 
-Desarrollado por **Joshua Flores** | Jireh Group SRL
+Desarrollado por **Joshua Flores** | Jireh Sabaoth Solotions SRL  
 
 ---
 
