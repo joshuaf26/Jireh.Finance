@@ -7,7 +7,7 @@ y este proyecto adhiere a [Versionamiento Semántico](https://semver.org/lang/es
 
 ---
 
-## [1.0.0] - 2024-XX-XX
+## [1.0.0] - 2025-01-28
 
 ### ✨ Agregado
 

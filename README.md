@@ -2,8 +2,10 @@
 
 **Biblioteca C# para cálculos financieros y generación de tablas de amortización de préstamos.**
 
+[![Build and Test](https://github.com/joshuaf26/Jireh.Finance/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/joshuaf26/Jireh.Finance/actions/workflows/build-and-test.yml)
 [![NuGet](https://img.shields.io/nuget/v/Jireh.Finance.svg)](https://www.nuget.org/packages/Jireh.Finance/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![.NET](https://img.shields.io/badge/.NET-8.0-blue.svg)](https://dotnet.microsoft.com/download)
 
 Desarrollado por **Joshua Flores** | Jireh Group SRL
 

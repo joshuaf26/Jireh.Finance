@@ -1,0 +1,24 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# C# files
+*.cs text diff=csharp
+
+# Project files
+*.csproj text
+*.sln text
+
+# Markdown files
+*.md text
+
+# Config files
+*.json text
+*.xml text
+*.yml text
+*.yaml text
+
+# Binary files
+*.dll binary
+*.exe binary
+*.nupkg binary
+*.snupkg binary
