@@ -1,6 +1,6 @@
 # Jireh.Finance
 
-**Biblioteca C# para c·lculos financieros y generaciÛn de tablas de amortizaciÛn de prÈstamos.**
+**Biblioteca C# para c√°lculos financieros y generaci√≥n de tablas de amortizaci√≥n de pr√©stamos.**
 
 [![Build and Test](https://github.com/joshuaf26/Jireh.Finance/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/joshuaf26/Jireh.Finance/actions/workflows/build-and-test.yml)
 [![NuGet](https://img.shields.io/nuget/v/Jireh.Finance.svg)](https://www.nuget.org/packages/Jireh.Finance/)
@@ -11,44 +11,44 @@ Desarrollado por **Joshua Flores** | Jireh Group SRL
 
 ---
 
-## ?? InstalaciÛn
+## üì¶ Instalaci√≥n
 
-### VÌa NuGet Package Manager
+### V√≠a NuGet Package Manager
 ```bash
 dotnet add package Jireh.Finance
 ```
 
-### VÌa Package Manager Console
+### V√≠a Package Manager Console
 ```powershell
 Install-Package Jireh.Finance
 ```
 
 ---
 
-## ?? CaracterÌsticas
+## üöÄ Caracter√≠sticas
 
-- ? **Sistema FrancÈs** - Cuotas fijas (el m·s com˙n)
-- ? **Sistema Alem·n** - Cuotas decrecientes con amortizaciÛn constante
-- ? **Sistema Americano** - Solo intereses, capital al final
-- ? **C·lculo inverso** - Determina monto m·ximo seg˙n cuota disponible
-- ? **MÈtricas completas** - Total pagado, intereses, capital
-- ? **PrÈstamos sin interÈs** - Manejo de tasa 0%
-- ? **Alta precisiÛn** - Uso de `decimal` para c·lculos financieros
-- ? **Corto y largo plazo** - Cualquier cantidad de perÌodos
+- ‚úÖ **Sistema Franc√©s** - Cuotas fijas (el m√°s com√∫n)
+- ‚úÖ **Sistema Alem√°n** - Cuotas decrecientes con amortizaci√≥n constante
+- ‚úÖ **Sistema Americano** - Solo intereses, capital al final
+- ‚úÖ **C√°lculo inverso** - Determina monto m√°ximo seg√∫n cuota disponible
+- ‚úÖ **M√©tricas completas** - Total pagado, intereses, capital
+- ‚úÖ **Pr√©stamos sin inter√©s** - Manejo de tasa 0%
+- ‚úÖ **Alta precisi√≥n** - Uso de `decimal` para c√°lculos financieros
+- ‚úÖ **Corto y largo plazo** - Cualquier cantidad de per√≠odos
 
 ---
 
-## ?? Uso B·sico
+## üìñ Uso B√°sico
 
-### 1. Sistema FrancÈs (Cuotas Fijas)
+### 1. Sistema Franc√©s (Cuotas Fijas)
 
-El sistema m·s utilizado en prÈstamos personales e hipotecas. La cuota mensual es constante durante toda la vida del prÈstamo.
+El sistema m√°s utilizado en pr√©stamos personales e hipotecas. La cuota mensual es constante durante toda la vida del pr√©stamo.
 
 ```csharp
 using Jireh.Finance.Services;
 using Jireh.Finance.Models;
 
-// PrÈstamo de $10,000 al 12% anual a 12 meses
+// Pr√©stamo de $10,000 al 12% anual a 12 meses
 var resultado = AmortizationCalculator.Calculate(
     principal: 10000m,
     annualRate: 12m,
@@ -73,14 +73,14 @@ Cuota mensual: $888.49
 Total a pagar: $10,661.85
 Intereses totales: $661.85
 
-PerÌodo 1: Pago=$888.49, InterÈs=$100.00, Capital=$788.49, Saldo=$9,211.51
-PerÌodo 2: Pago=$888.49, InterÈs=$92.12, Capital=$796.37, Saldo=$8,415.14
+Per√≠odo 1: Pago=$888.49, Inter√©s=$100.00, Capital=$788.49, Saldo=$9,211.51
+Per√≠odo 2: Pago=$888.49, Inter√©s=$92.12, Capital=$796.37, Saldo=$8,415.14
 ...
 ```
 
-### 2. Sistema Alem·n (Cuotas Decrecientes)
+### 2. Sistema Alem√°n (Cuotas Decrecientes)
 
-AmortizaciÛn constante del capital. Las cuotas disminuyen con el tiempo.
+Amortizaci√≥n constante del capital. Las cuotas disminuyen con el tiempo.
 
 ```csharp
 var resultado = AmortizationCalculator.Calculate(
@@ -91,20 +91,20 @@ var resultado = AmortizationCalculator.Calculate(
 );
 
 Console.WriteLine($"Primera cuota: {resultado.Schedule[0].Payment:C2}");
-Console.WriteLine($"⁄ltima cuota: {resultado.Schedule[^1].Payment:C2}");
+Console.WriteLine($"√öltima cuota: {resultado.Schedule[^1].Payment:C2}");
 Console.WriteLine($"Intereses totales: {resultado.TotalInterest:C2}");
 ```
 
 **Salida:**
 ```
 Primera cuota: $933.33
-⁄ltima cuota: $841.67
+√öltima cuota: $841.67
 Intereses totales: $650.00
 ```
 
 ### 3. Sistema Americano (Bullet Loan)
 
-Solo se pagan intereses cada perÌodo. El capital completo se paga al final.
+Solo se pagan intereses cada per√≠odo. El capital completo se paga al final.
 
 ```csharp
 var resultado = AmortizationCalculator.Calculate(
@@ -115,33 +115,33 @@ var resultado = AmortizationCalculator.Calculate(
 );
 
 Console.WriteLine($"Cuota mensual: {resultado.Schedule[0].Payment:C2}");
-Console.WriteLine($"⁄ltima cuota: {resultado.Schedule[^1].Payment:C2}");
+Console.WriteLine($"√öltima cuota: {resultado.Schedule[^1].Payment:C2}");
 ```
 
 **Salida:**
 ```
 Cuota mensual: $100.00
-⁄ltima cuota: $10,100.00  (capital + interÈs)
+√öltima cuota: $10,100.00  (capital + inter√©s)
 ```
 
 ---
 
-## ?? Funciones Avanzadas
+## üîß Funciones Avanzadas
 
-### Calcular Monto M·ximo de PrÈstamo
+### Calcular Monto M√°ximo de Pr√©stamo
 
-Si sabes cu·nto puedes pagar mensualmente, calcula el monto m·ximo que puedes solicitar:
+Si sabes cu√°nto puedes pagar mensualmente, calcula el monto m√°ximo que puedes solicitar:
 
 ```csharp
-// øCu·nto puedo pedir si puedo pagar $500 mensuales?
+// ¬øCu√°nto puedo pedir si puedo pagar $500 mensuales?
 var montoMaximo = AmortizationCalculator.CalculateLoanAmount(
     monthlyPayment: 500m,
     annualRate: 15m,
     months: 24
 );
 
-Console.WriteLine($"Monto m·ximo: {montoMaximo:C2}");
-// Salida: Monto m·ximo: $10,633.96
+Console.WriteLine($"Monto m√°ximo: {montoMaximo:C2}");
+// Salida: Monto m√°ximo: $10,633.96
 ```
 
 ### Calcular Cuota Mensual
@@ -157,9 +157,9 @@ Console.WriteLine($"Cuota mensual: {cuotaMensual:C2}");
 // Salida: Cuota mensual: $484.01
 ```
 
-### PrÈstamos Sin InterÈs
+### Pr√©stamos Sin Inter√©s
 
-La biblioteca maneja correctamente prÈstamos con tasa 0%:
+La biblioteca maneja correctamente pr√©stamos con tasa 0%:
 
 ```csharp
 var resultado = AmortizationCalculator.Calculate(
@@ -174,23 +174,23 @@ Console.WriteLine($"Cuota mensual: {resultado.Schedule[0].Payment:C2}");
 
 ---
 
-## ?? Ejemplos Pr·cticos
+## üìä Ejemplos Pr√°cticos
 
-### PrÈstamo Personal (Corto Plazo)
+### Pr√©stamo Personal (Corto Plazo)
 
 ```csharp
-// PrÈstamo personal de $5,000 a 18 meses
+// Pr√©stamo personal de $5,000 a 18 meses
 var prestamo = AmortizationCalculator.Calculate(5000m, 18m, 18);
 
 Console.WriteLine(prestamo);
-// PrÈstamo de $5,000.00 a 18% anual en 18 meses. 
+// Pr√©stamo de $5,000.00 a 18% anual en 18 meses. 
 // Total a pagar: $5,707.42 (Intereses: $707.42)
 ```
 
-### PrÈstamo Hipotecario (Largo Plazo)
+### Pr√©stamo Hipotecario (Largo Plazo)
 
 ```csharp
-// Hipoteca de $150,000 a 30 aÒos (360 meses)
+// Hipoteca de $150,000 a 30 a√±os (360 meses)
 var hipoteca = AmortizationCalculator.Calculate(150000m, 7.5m, 360);
 
 Console.WriteLine($"Cuota mensual: {hipoteca.Schedule[0].Payment:C2}");
@@ -199,7 +199,7 @@ Console.WriteLine($"Total de intereses: {hipoteca.TotalInterest:C2}");
 // Total de intereses: $227,576.00
 ```
 
-### Comparar Sistemas de AmortizaciÛn
+### Comparar Sistemas de Amortizaci√≥n
 
 ```csharp
 var monto = 20000m;
@@ -210,48 +210,48 @@ var frances = AmortizationCalculator.Calculate(monto, tasa, plazo, AmortizationT
 var aleman = AmortizationCalculator.Calculate(monto, tasa, plazo, AmortizationType.German);
 var americano = AmortizationCalculator.Calculate(monto, tasa, plazo, AmortizationType.American);
 
-Console.WriteLine($"FrancÈs - Total: {frances.TotalPaid:C2}, Intereses: {frances.TotalInterest:C2}");
-Console.WriteLine($"Alem·n - Total: {aleman.TotalPaid:C2}, Intereses: {aleman.TotalInterest:C2}");
+Console.WriteLine($"Franc√©s - Total: {frances.TotalPaid:C2}, Intereses: {frances.TotalInterest:C2}");
+Console.WriteLine($"Alem√°n - Total: {aleman.TotalPaid:C2}, Intereses: {aleman.TotalInterest:C2}");
 Console.WriteLine($"Americano - Total: {americano.TotalPaid:C2}, Intereses: {americano.TotalInterest:C2}");
 
 /*
-FrancÈs - Total: $22,645.20, Intereses: $2,645.20
-Alem·n - Total: $22,500.00, Intereses: $2,500.00
+Franc√©s - Total: $22,645.20, Intereses: $2,645.20
+Alem√°n - Total: $22,500.00, Intereses: $2,500.00
 Americano - Total: $24,800.00, Intereses: $4,800.00
 */
 ```
 
 ---
 
-## ?? API Reference
+## üìö API Reference
 
 ### `AmortizationCalculator`
 
-#### MÈtodos Principales
+#### M√©todos Principales
 
-| MÈtodo | DescripciÛn |
+| M√©todo | Descripci√≥n |
 |--------|-------------|
-| `Calculate(principal, annualRate, months, type)` | Calcula tabla de amortizaciÛn completa |
-| `Generate(principal, annualRate, months)` | Genera tabla (Sistema FrancÈs) - retrocompatible |
+| `Calculate(principal, annualRate, months, type)` | Calcula tabla de amortizaci√≥n completa |
+| `Generate(principal, annualRate, months)` | Genera tabla (Sistema Franc√©s) - retrocompatible |
 | `CalculateMonthlyPayment(principal, annualRate, months)` | Calcula cuota mensual |
-| `CalculateLoanAmount(monthlyPayment, annualRate, months)` | Calcula monto m·ximo del prÈstamo |
+| `CalculateLoanAmount(monthlyPayment, annualRate, months)` | Calcula monto m√°ximo del pr√©stamo |
 
 ### Modelos
 
 #### `LoanResult`
-- `Principal` - Monto del prÈstamo
+- `Principal` - Monto del pr√©stamo
 - `AnnualRate` - Tasa anual (%)
-- `Periods` - Cantidad de perÌodos
+- `Periods` - Cantidad de per√≠odos
 - `AmortizationType` - Sistema utilizado
-- `Schedule` - Tabla de amortizaciÛn
+- `Schedule` - Tabla de amortizaci√≥n
 - `TotalPaid` - Total pagado (propiedad calculada)
 - `TotalInterest` - Total intereses (propiedad calculada)
 - `TotalPrincipal` - Total capital (propiedad calculada)
 
 #### `AmortizationRow`
-- `Period` - N˙mero del perÌodo
+- `Period` - N√∫mero del per√≠odo
 - `Payment` - Pago total
-- `Interest` - InterÈs del perÌodo
+- `Interest` - Inter√©s del per√≠odo
 - `Principal` - Capital amortizado
 - `Balance` - Saldo restante
 
@@ -262,33 +262,33 @@ Americano - Total: $24,800.00, Intereses: $4,800.00
 
 ---
 
-## ?? Casos de Uso
+## üéØ Casos de Uso
 
-### ?? Entidades Financieras
+### üè¶ Entidades Financieras
 - Calcular cuotas para cotizaciones
-- Generar tablas de amortizaciÛn para clientes
-- Comparar diferentes opciones de prÈstamo
+- Generar tablas de amortizaci√≥n para clientes
+- Comparar diferentes opciones de pr√©stamo
 
-### ?? Aplicaciones de Finanzas Personales
-- Calculadoras de prÈstamos
-- PlanificaciÛn financiera
-- An·lisis de capacidad de pago
+### üíº Aplicaciones de Finanzas Personales
+- Calculadoras de pr√©stamos
+- Planificaci√≥n financiera
+- An√°lisis de capacidad de pago
 
-### ?? Software Empresarial (ERP/CRM)
-- MÛdulos de crÈdito
-- GestiÛn de carteras de prÈstamos
+### üè¢ Software Empresarial (ERP/CRM)
+- M√≥dulos de cr√©dito
+- Gesti√≥n de carteras de pr√©stamos
 - Reportes financieros
 
 ---
 
-## ?? Requisitos
+## ‚öôÔ∏è Requisitos
 
 - **.NET 8.0** o superior
 - Ninguna dependencia externa
 
 ---
 
-## ?? Contribuir
+## ü§ù Contribuir
 
 Las contribuciones son bienvenidas. Por favor:
 
@@ -300,53 +300,53 @@ Las contribuciones son bienvenidas. Por favor:
 
 ---
 
-## ?? Licencia
+## üìÑ Licencia
 
-Este proyecto est· licenciado bajo la Licencia MIT. Consulta el archivo LICENSE para m·s detalles.
+Este proyecto est√° licenciado bajo la Licencia MIT. Consulta el archivo LICENSE para m√°s detalles.
 
 ---
 
-## ????? Autor
+## üë®‚Äçüíª Autor
 
 **Joshua Flores**  
-Jireh Group SRL  
-?? Contacto: [GitHub](https://github.com/joshuaf26)
+Jireh Sabaoth Solotions SRL  
+üìß Contacto: [GitHub](https://github.com/joshuaf26)
 
 ---
 
-## ?? Roadmap (Futuras Versiones)
+## üîÆ Roadmap (Futuras Versiones)
 
-- [ ] C·lculo de TIR (Tasa Interna de Retorno)
+- [ ] C√°lculo de TIR (Tasa Interna de Retorno)
 - [ ] Valor Presente Neto (VPN)
 - [ ] Anualidades y perpetuidades
 - [ ] Bonos y valores de renta fija
-- [ ] ConversiÛn entre tasas (nominal, efectiva, continua)
+- [ ] Conversi√≥n entre tasas (nominal, efectiva, continua)
 - [ ] Flujos de caja irregulares
-- [ ] ExportaciÛn a Excel/PDF
-- [ ] Gr·ficos de amortizaciÛn
+- [ ] Exportaci√≥n a Excel/PDF
+- [ ] Gr√°ficos de amortizaci√≥n
 
 ---
 
-## ? FAQ
+## ‚ùì FAQ
 
-**øPuedo usar esto en proyectos comerciales?**  
-SÌ, la licencia MIT permite uso comercial sin restricciones.
+**¬øPuedo usar esto en proyectos comerciales?**  
+S√≠, la licencia MIT permite uso comercial sin restricciones.
 
-**øFunciona para prÈstamos en cualquier moneda?**  
-SÌ, los c·lculos son independientes de la moneda. Los resultados son valores numÈricos.
+**¬øFunciona para pr√©stamos en cualquier moneda?**  
+S√≠, los c√°lculos son independientes de la moneda. Los resultados son valores num√©ricos.
 
-**øCÛmo maneja los errores de redondeo?**  
-La ˙ltima cuota se ajusta autom·ticamente para eliminar residuos de redondeo.
+**¬øC√≥mo maneja los errores de redondeo?**  
+La √∫ltima cuota se ajusta autom√°ticamente para eliminar residuos de redondeo.
 
-**øPuedo usar perÌodos distintos a meses?**  
-Los c·lculos son genÈricos. Aseg˙rate de ajustar la tasa al perÌodo correspondiente.
+**¬øPuedo usar per√≠odos distintos a meses?**  
+Los c√°lculos son gen√©ricos. Aseg√∫rate de ajustar la tasa al per√≠odo correspondiente.
 
 ---
 
 <div align="center">
 
-**? Si te resulta ˙til, considera darle una estrella al proyecto ?**
+**‚≠ê Si te resulta √∫til, considera darle una estrella al proyecto ‚≠ê**
 
-[Reportar Bug](https://github.com/joshuaf26/Jireh.Finance/issues) ∑ [Solicitar Feature](https://github.com/joshuaf26/Jireh.Finance/issues)
+[Reportar Bug](https://github.com/joshuaf26/Jireh.Finance/issues) ¬∑ [Solicitar Feature](https://github.com/joshuaf26/Jireh.Finance/issues)
 
 </div>
