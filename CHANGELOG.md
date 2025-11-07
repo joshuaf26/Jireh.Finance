@@ -1,4 +1,4 @@
-﻿# Historial de Cambios - Jireh.Finance
+# Historial de Cambios - Jireh.Finance
 
 Todos los cambios notables de este proyecto serán documentados en este archivo.
 
@@ -130,6 +130,6 @@ y este proyecto adhiere a [Versionamiento Semántico](https://semver.org/lang/es
 ## Créditos
 
 **Desarrollador:** Joshua Flores  
-**Organización:** Jireh Group SRL  
+**Organización:** Jireh Sabaoth Solotions SRL  
 **Licencia:** MIT License  
 **Repositorio:** https://github.com/joshuaf26/Jireh.Finance
